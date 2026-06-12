@@ -12,6 +12,11 @@ class CustomerService
         return User::where('role', 'customer')->latest()->get();
     }
 
+    public function delete($id) {
+        $customer = User::where('role', 'customer')->findOrFail($id);
+        $customer->delete();
+    }
+
     public function getById($id)
     {
         return User::where('role', 'customer')->findOrFail($id);

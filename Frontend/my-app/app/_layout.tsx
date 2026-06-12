@@ -1,11 +1,17 @@
+// app/_layout.tsx
 import { Stack } from "expo-router";
+import { AppProvider } from "../src/context/AppContext";
 
-export default function Layout() {
+export default function RootLayout() {
   return (
-    <Stack screenOptions={{ headerShown: false }}>
-      <Stack.Screen name="index" />
-      <Stack.Screen name="(auth)" />
-      <Stack.Screen name="(tabs)" />
-    </Stack>
+    <AppProvider>
+      <Stack screenOptions={{ headerShown: false }}>
+        <Stack.Screen name="index" />
+        <Stack.Screen name="(auth)" />
+        <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="booking" />
+        <Stack.Screen name="Admin" />
+      </Stack>
+    </AppProvider>
   );
 }
