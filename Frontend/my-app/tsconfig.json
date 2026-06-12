@@ -3,15 +3,24 @@
   "compilerOptions": {
     "strict": true,
     "paths": {
-      "@/*": [
-        "./*"
-      ]
+      "@/*": ["./*"]
     }
   },
   "include": [
     "**/*.ts",
     "**/*.tsx",
     ".expo/types/**/*.ts",
-    "expo-env.d.ts"
-, "app/(tabs)/profile.js", "app/(tabs)/home.js", "app/(tabs)/_bookings.js", "app/(tabs)/_layout.js", "app/(auth)/register.js", "app/(auth)/login.js", "app/booking.tsx", "src/components/AppBackground.js", "app/Admin/booking-details.js"  ]
+    "expo-env.d.ts",
+    "app/(tabs)/profile.tsx",
+    "app/(tabs)/home.tsx",
+    "app/(tabs)/_bookings.tsx",
+    "app/(tabs)/_layout.tsx",
+    "app/(auth)/register.tsx",
+    "app/(auth)/login.tsx",
+    "app/booking.tsx",
+    "src/components/AppBackground.js",
+    "app/Admin/booking-details.tsx",
+    "src/context/LanguageContext.ts",
+    "app/Admin/dashboard.tsx"
+, "src/context/AppContext.tsx"  ]
 }

@@ -32,8 +32,13 @@ Route::middleware(['auth:sanctum', 'admin'])->group(function () {
 });
 
 // ================= CUSTOMERS =================
+Route::middleware('auth:sanctum')->group(function () {
+   Route::put('/customers/{id}', [CustomerController::class, 'update']);
+});
 
 Route::middleware(['auth:sanctum', 'admin'])->group(function () {
+    
+    Route::delete('/customers/{id}', [CustomerController::class, 'destroy']);
     Route::post('/customers', [CustomerController::class, 'store']);
     Route::get('/customers/{id}', [CustomerController::class, 'show']);
     Route::get('/customers', [CustomerController::class, 'index']);

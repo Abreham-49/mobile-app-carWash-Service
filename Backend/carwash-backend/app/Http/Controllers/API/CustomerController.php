@@ -24,6 +24,12 @@ class CustomerController extends Controller
         return CustomerResource::collection($customers);
     }
 
+    // DELETE /customers/{id}
+    public function destroy($id)
+    {
+        $this->customerService->delete($id);
+        return response()->json(['message' => 'Customer deleted successfully']);
+    }
     // GET /customers/{id}
     public function show($id)
     {
